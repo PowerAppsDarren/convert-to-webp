@@ -1,0 +1,6 @@
+{
+  "projectName": "convert-to-webp",
+  "version": "1.0.0",
+  "description": "Python CLI utility to batch-convert images to WebP format",
+  "createdAt": "2026-02-12T16:22:00.000Z"
+}
