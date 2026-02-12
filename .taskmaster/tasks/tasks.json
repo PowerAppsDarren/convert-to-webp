@@ -6,13 +6,13 @@
         "title": "Set up Python project structure and dependencies",
         "description": "Create the Python project structure with convert.py entry point, requirements.txt (Pillow, CairoSVG), and ensure import/, export/, processed/ directories exist. Create a virtual environment setup script or instructions.",
         "priority": "high",
-        "status": "pending",
+        "status": "done",
         "dependencies": [],
         "subtasks": [
-          { "id": 1, "title": "Create convert.py entry point file", "status": "pending" },
-          { "id": 2, "title": "Create requirements.txt with Pillow and CairoSVG", "status": "pending" },
-          { "id": 3, "title": "Ensure import/export/processed directories exist with .gitkeep", "status": "pending" },
-          { "id": 4, "title": "Add .gitignore for Python artifacts and venv", "status": "pending" }
+          { "id": 1, "title": "Create convert.py entry point file", "status": "done" },
+          { "id": 2, "title": "Create requirements.txt with Pillow and CairoSVG", "status": "done" },
+          { "id": 3, "title": "Ensure import/export/processed directories exist with .gitkeep", "status": "done" },
+          { "id": 4, "title": "Add .gitignore for Python artifacts and venv", "status": "done" }
         ]
       },
       {
@@ -20,12 +20,12 @@
         "title": "Implement recursive directory scanning of import folder",
         "description": "Build the logic to recursively walk the import/ directory, discover all image files (jpg, jpeg, png, bmp, svg), and build a list of files to process along with their relative paths for structure preservation.",
         "priority": "high",
-        "status": "pending",
+        "status": "done",
         "dependencies": ["1"],
         "subtasks": [
-          { "id": 1, "title": "Implement os.walk or pathlib recursive scan of import/", "status": "pending" },
-          { "id": 2, "title": "Filter files by supported extensions (jpg, jpeg, png, bmp, svg)", "status": "pending" },
-          { "id": 3, "title": "Track relative paths for directory structure preservation", "status": "pending" }
+          { "id": 1, "title": "Implement os.walk or pathlib recursive scan of import/", "status": "done" },
+          { "id": 2, "title": "Filter files by supported extensions (jpg, jpeg, png, bmp, svg)", "status": "done" },
+          { "id": 3, "title": "Track relative paths for directory structure preservation", "status": "done" }
         ]
       },
       {
@@ -33,13 +33,13 @@
         "title": "Implement JPEG/PNG/BMP to WebP conversion with Pillow",
         "description": "Use Pillow to convert raster images (JPEG, PNG, BMP) to WebP format. Use quality=80 for lossy formats, preserve transparency/alpha for PNG. Save with same base filename and .webp extension.",
         "priority": "high",
-        "status": "pending",
+        "status": "done",
         "dependencies": ["1"],
         "subtasks": [
-          { "id": 1, "title": "Implement Pillow-based conversion for JPEG files", "status": "pending" },
-          { "id": 2, "title": "Implement Pillow-based conversion for PNG files (preserve alpha)", "status": "pending" },
-          { "id": 3, "title": "Implement Pillow-based conversion for BMP files", "status": "pending" },
-          { "id": 4, "title": "Set sensible WebP quality defaults (80-85%)", "status": "pending" }
+          { "id": 1, "title": "Implement Pillow-based conversion for JPEG files", "status": "done" },
+          { "id": 2, "title": "Implement Pillow-based conversion for PNG files (preserve alpha)", "status": "done" },
+          { "id": 3, "title": "Implement Pillow-based conversion for BMP files", "status": "done" },
+          { "id": 4, "title": "Set sensible WebP quality defaults (80-85%)", "status": "done" }
         ]
       },
       {
@@ -47,12 +47,12 @@
         "title": "Implement SVG to WebP conversion with CairoSVG",
         "description": "Use CairoSVG to render SVG files to PNG in memory, then convert to WebP via Pillow. Handle SVG-specific edge cases (missing viewBox, invalid SVG).",
         "priority": "high",
-        "status": "pending",
+        "status": "done",
         "dependencies": ["3"],
         "subtasks": [
-          { "id": 1, "title": "Implement CairoSVG SVG→PNG rendering", "status": "pending" },
-          { "id": 2, "title": "Pipe CairoSVG output to Pillow for PNG→WebP conversion", "status": "pending" },
-          { "id": 3, "title": "Handle SVG error cases gracefully", "status": "pending" }
+          { "id": 1, "title": "Implement CairoSVG SVG to PNG rendering", "status": "done" },
+          { "id": 2, "title": "Pipe CairoSVG output to Pillow for PNG to WebP conversion", "status": "done" },
+          { "id": 3, "title": "Handle SVG error cases gracefully", "status": "done" }
         ]
       },
       {
@@ -60,11 +60,11 @@
         "title": "Implement directory structure mirroring for export and processed",
         "description": "Before writing converted files, create the matching subdirectory structure in export/ and processed/. Ensure paths from import/ are exactly mirrored.",
         "priority": "high",
-        "status": "pending",
+        "status": "done",
         "dependencies": ["2"],
         "subtasks": [
-          { "id": 1, "title": "Create matching subdirectories in export/ before writing", "status": "pending" },
-          { "id": 2, "title": "Create matching subdirectories in processed/ before moving", "status": "pending" }
+          { "id": 1, "title": "Create matching subdirectories in export/ before writing", "status": "done" },
+          { "id": 2, "title": "Create matching subdirectories in processed/ before moving", "status": "done" }
         ]
       },
       {
@@ -72,12 +72,12 @@
         "title": "Implement post-conversion file move to processed folder",
         "description": "After each successful conversion, move the original source file from import/ to the matching path in processed/. Only move after confirmed successful WebP creation.",
         "priority": "high",
-        "status": "pending",
+        "status": "done",
         "dependencies": ["5"],
         "subtasks": [
-          { "id": 1, "title": "Move original file to processed/ after successful conversion", "status": "pending" },
-          { "id": 2, "title": "Verify WebP file exists before moving original", "status": "pending" },
-          { "id": 3, "title": "Handle file move errors (permissions, locked files)", "status": "pending" }
+          { "id": 1, "title": "Move original file to processed/ after successful conversion", "status": "done" },
+          { "id": 2, "title": "Verify WebP file exists before moving original", "status": "done" },
+          { "id": 3, "title": "Handle file move errors (permissions, locked files)", "status": "done" }
         ]
       },
       {
@@ -85,13 +85,13 @@
         "title": "Add error handling and processing summary",
         "description": "Wrap all conversions in try/except. Skip unsupported files with warnings. Log errors per file without stopping the batch. Print a summary at the end: X converted, Y skipped, Z errors.",
         "priority": "medium",
-        "status": "pending",
+        "status": "done",
         "dependencies": ["3", "4", "6"],
         "subtasks": [
-          { "id": 1, "title": "Add try/except around each file conversion", "status": "pending" },
-          { "id": 2, "title": "Log warnings for unsupported file types", "status": "pending" },
-          { "id": 3, "title": "Track and display conversion summary (converted/skipped/errors)", "status": "pending" },
-          { "id": 4, "title": "Log individual file errors without stopping batch", "status": "pending" }
+          { "id": 1, "title": "Add try/except around each file conversion", "status": "done" },
+          { "id": 2, "title": "Log warnings for unsupported file types", "status": "done" },
+          { "id": 3, "title": "Track and display conversion summary (converted/skipped/errors)", "status": "done" },
+          { "id": 4, "title": "Log individual file errors without stopping batch", "status": "done" }
         ]
       },
       {
@@ -99,14 +99,14 @@
         "title": "Create end-to-end test with sample images",
         "description": "Create a test script that places sample images (JPEG, PNG, BMP, SVG) including some in subdirectories into import/, runs the converter, and validates: WebP files exist in export/ with correct structure, originals moved to processed/, correct file count, and no files left in import/.",
         "priority": "high",
-        "status": "pending",
+        "status": "done",
         "dependencies": ["7"],
         "subtasks": [
-          { "id": 1, "title": "Create sample test images (or generate programmatically)", "status": "pending" },
-          { "id": 2, "title": "Build test script that runs converter and validates output", "status": "pending" },
-          { "id": 3, "title": "Verify directory structure preservation in export/ and processed/", "status": "pending" },
-          { "id": 4, "title": "Verify import/ is empty after processing", "status": "pending" },
-          { "id": 5, "title": "Verify summary counts are correct", "status": "pending" }
+          { "id": 1, "title": "Create sample test images (or generate programmatically)", "status": "done" },
+          { "id": 2, "title": "Build test script that runs converter and validates output", "status": "done" },
+          { "id": 3, "title": "Verify directory structure preservation in export/ and processed/", "status": "done" },
+          { "id": 4, "title": "Verify import/ is empty after processing", "status": "done" },
+          { "id": 5, "title": "Verify summary counts are correct", "status": "done" }
         ]
       }
     ]
