@@ -1,4 +1,4 @@
-this a is python app that, when run. It will check in the `import` folder for any images
+STEP ONE: this a is python app that, when run. It will check in the `import` folder for any images
   like JPEGs, bitmaps, SVGs, and PNGs.
 
   We want to at least provide support for those. We need to create WebP formatted images and
@@ -21,3 +21,5 @@ this a is python app that, when run. It will check in the `import` folder for an
   the file that was just processed and move it over to `processed`. And again, still
   respecting those folder structures. Help me plan all this out. That's the MVP. Let's get it
   done.
+  STEP TWO: run shrink_webp.py script in a folder with converted files (i.e.export folder) to reduce
+  the size of each file to unde 250 kb, best for SEO. - MK
