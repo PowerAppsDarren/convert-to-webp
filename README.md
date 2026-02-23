@@ -1,5 +1,5 @@
 STEP ONE: this a is python app that, when run. It will check in the `import` folder for any images
-  like JPEGs, bitmaps, SVGs, and PNGs.
+  like JPEGs, bitmaps, SVGs, and PNGs. It will convert them to .WEBp files. Goto Step TWO
 
   We want to at least provide support for those. We need to create WebP formatted images and
   use the same exact names as the original files that the app will find in the `import`
