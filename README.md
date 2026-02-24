@@ -1,5 +1,5 @@
 **STEP ONE:** this a is python app that, when run. It will check in the `import` folder for any images
-  like JPEGs, bitmaps, SVGs, and PNGs. It will convert them to .WEBp files. 
+  like JPEGs, bitmaps, SVGs, and PNGs. It will convert them to .WEBp files. Clone the files locally.
   
   **How to**: You will need to install the two required apps in the requirements.txt file. Pillow>=10.0.0 & CairoSVG>=2.7.0
 
@@ -25,7 +25,9 @@
   the file that was just processed and move it over to `processed`. And again, still
   respecting those folder structures. Help me plan all this out. That's the MVP. Let's get it
   done.
+
   **STEP TWO:** 
+  
   Go to the folder that contains all the files "Drive Letter:\Folder Name\convert-to-webp" 
   Click in the address bar and type "cmd" and a console will open.
   Now type "python convert.py" and it will convert all image files to .webp files, you will receive status on the files converted. STEP One completed.
