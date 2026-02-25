@@ -25,3 +25,19 @@ CairoSVG on Windows needs GTK3 Runtime (`winget install tschoonj.GTKForWindows`)
 
 ### Status
 All implementation complete. Tool is ready for use.
+
+---
+
+## Session: 2026-02-25 ~17:57 EST
+
+### What Was Done
+- Fetched latest from GitHub origin
+- Fast-forward pulled 5 upstream commits into local `main`
+- Upstream added `shrink_webp.py` (new file) and expanded `README.md` with usage steps
+
+### Files Changed (by upstream pull)
+- `README.md` (updated — usage steps and clarifications)
+- `shrink_webp.py` (new — WebP image shrinking utility)
+
+### Status
+Local branch up to date with origin/main.
